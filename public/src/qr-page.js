@@ -1,4 +1,4 @@
-const targetUrl = new URL('/?utm_source=qr&utm_medium=print&utm_campaign=raheeq_qr_card', window.location.href).href;
+const targetUrl = 'https://magiclightbox5-prog.github.io/rahiq-education/?utm_source=qr&utm_medium=print&utm_campaign=raheeq_qr_card';
 const targetUrlElement = document.querySelector('[data-qr-url]');
 const qrContainer = document.querySelector('[data-qr-code]');
 const copyButton = document.querySelector('[data-copy-qr-url]');
@@ -29,7 +29,7 @@ const renderQr = () => {
     height: 270,
     type: 'canvas',
     data: targetUrl,
-    image: new URL('/images/optimized/raheeq-logo.webp', window.location.origin).href,
+    image: new URL('../images/optimized/raheeq-logo.webp', window.location.href).href,
     dotsOptions: { color: '#174943', type: 'rounded' },
     cornersSquareOptions: { color: '#9a762e', type: 'extra-rounded' },
     cornersDotOptions: { color: '#9a762e', type: 'dot' },
