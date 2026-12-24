@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#174943" />
+  <meta name="description" content="امسح رمز QR لفتح موقع رحيق على الجوال." />
+  <title>فتح رحيق عبر الجوال | رحيق</title>
+  <link href="/raheeq-mark.svg" rel="icon" type="image/svg+xml" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="/src/style.css" rel="stylesheet" />
+  <link href="/src/localization.css" rel="stylesheet" />
+  <link href="/src/structure.css" rel="stylesheet" />
+  <link href="/src/refreshed.css" rel="stylesheet" />
+  <link href="/src/qr-page.css" rel="stylesheet" />
+  <script src="/src/main.js" type="module"></script>
+  <script src="https://unpkg.com/qr-code-styling@1.9.2/lib/qr-code-styling.js" defer></script>
+  <script src="/src/qr-page.js" defer></script>
+  <script src="/src/qr-tracking.js" defer></script>
+</head>
+<body class="qr-page">
+  <a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <a aria-label="رحيق — الصفحة الرئيسية" class="brand" href="/">
+      <img alt="شعار رحيق" class="brand-logo" src="/images/optimized/raheeq-logo.webp" />
+      <span class="brand-text"><strong>رحيق</strong><small>وسائل تعليمية حديثة</small></span>
+    </a>
+    <button aria-controls="site-navigation" aria-expanded="false" aria-label="فتح القائمة" class="menu-toggle" type="button"><span></span><span></span></button>
+    <nav aria-label="القائمة الرئيسية" class="main-nav" id="site-navigation">
+      <a class="nav-home" href="/">الرئيسية</a>
+      <a class="nav-home qr-nav-link" aria-current="page" href="/qr/"><span aria-hidden="true">▦</span> فتح عبر الجوال</a>
+      <a class="nav-cta" href="/contact/">تواصل معنا <span aria-hidden="true">↙</span></a>
+    </nav>
+    <button aria-label="التبديل إلى الإنجليزية" class="language-toggle header-language" type="button">English</button>
+  </header>
+
+  <main id="main-content">
+    <section class="qr-hero" aria-labelledby="qr-title">
+      <div class="qr-hero-copy">
+        <p class="qr-kicker">رابط سريع إلى رحيق</p>
+        <h1 id="qr-title">افتح الموقع<br /><em>على جوالك.</em></h1>
+        <p>وجّه كاميرا الهاتف إلى رمز QR لفتح الصفحة الرئيسية لموقع رحيق مباشرة، دون كتابة العنوان يدوياً.</p>
+      </div>
+      <div class="qr-card">
+        <div class="qr-print-brand">
+          <img alt="شعار رحيق" src="/images/optimized/raheeq-logo.webp" />
+          <div><strong>رحيق</strong><span>وسائل تعليمية حديثة</span></div>
+        </div>
+        <div class="qr-print-title">معرفة ترى، وتركّب، وتكتشف.</div>
+        <div class="qr-frame"><div aria-label="رمز QR لفتح الصفحة الرئيسية" data-qr-code></div></div>
+        <p class="qr-instruction">امسح الرمز بكاميرا الجوال</p>
+        <p class="qr-print-caption">واكتشف عالم رحيق التعليمي</p>
+        <p class="qr-status" data-qr-status role="status">جارٍ تجهيز الرمز…</p>
+        <div class="qr-url-row"><code data-qr-url></code><button class="qr-copy" data-copy-qr-url type="button">نسخ الرابط</button></div>
+        <div class="qr-actions"><button class="qr-print" data-print-qr type="button">طباعة رمز QR</button></div>
+        <div class="qr-counter" aria-label="إحصائيات QR"><span>فتحات QR على هذا الجهاز</span><strong data-qr-count>0</strong><small>عداد محلي لا يخلط بيانات الزوار</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer-new">
+    <div class="footer-top"><a class="brand footer-brand" href="/"><img alt="شعار رحيق" class="brand-logo" src="/images/optimized/raheeq-logo.webp" /><span class="brand-text"><strong>رحيق</strong><small>وسائل تعليمية حديثة</small></span></a><p>تراث الحكاية بتقنيات اليوم.</p></div>
+    <div class="footer-links"><a href="/">الرئيسية</a><a href="/about/">عن رحيق</a><a href="/tools/">الوسائل التعليمية</a><a href="/contact/">تواصل معنا</a></div>
+    <div class="footer-bottom"><span class="copyright">© رحيق</span></div>
+  </footer>
+</body>
+</html>

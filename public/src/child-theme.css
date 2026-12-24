@@ -1,0 +1,50 @@
+/* Raheeq — playful, accessible educational theme. Existing content/layout untouched. */
+:root{--kid-bg:#fffaf0;--kid-wash:#fff2d3;--kid-primary:#176960;--kid-dark:#173b45;--kid-accent:#f3be4f;--kid-blue:#e0f3ff;--kid-lilac:#f0e8ff;--kid-mint:#dcf4e9;--kid-peach:#ffe8db;--kid-border:#d8e4df;--kid-shadow:0 8px 22px #173b4510;--pine:var(--kid-primary);--deep:var(--kid-dark);--ink:var(--kid-dark);--paper:#fff;--cream:var(--kid-wash);--gold:var(--kid-accent);--line:var(--kid-border)}
+:root[data-kid-theme="ocean"]{--kid-bg:#f2fbff;--kid-wash:#dff4ff;--kid-primary:#185c87;--kid-dark:#183b57;--kid-accent:#ffd36d;--kid-blue:#dceeff;--kid-lilac:#e9e5ff;--kid-mint:#daf5f0;--kid-peach:#ffe9df;--kid-border:#cbdfea}
+:root[data-kid-theme="garden"]{--kid-bg:#f6fcf1;--kid-wash:#e5f5da;--kid-primary:#326c48;--kid-dark:#263e35;--kid-accent:#ffd274;--kid-blue:#e0f2ff;--kid-lilac:#f2e7ff;--kid-mint:#dcf2d8;--kid-peach:#ffebde;--kid-border:#d4e5cd}
+body{background-color:var(--kid-bg);background-image:radial-gradient(circle at 15% 5%,var(--kid-blue),transparent 27rem),radial-gradient(circle at 94% 27%,var(--kid-wash),transparent 29rem),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='84' viewBox='0 0 96 84'%3E%3Cg fill='none' stroke='%23176960' stroke-opacity='.055' stroke-width='1.2'%3E%3Cpath d='M24 2 46 14 46 40 24 52 2 40 2 14Z M72 2 94 14 94 40 72 52 50 40 50 14Z M48 44 70 56 70 82 48 94 26 82 26 56Z'/%3E%3C/g%3E%3C/svg%3E");color:var(--kid-dark)}
+.architecture-page .site-header{background:#fff;box-shadow:0 4px 18px #173b4510;border-bottom:3px solid var(--kid-accent)}
+.architecture-page .nav-group>summary,.architecture-page .main-nav>a:not(.nav-cta){color:var(--kid-dark);border-radius:9px}
+.architecture-page .nav-group>summary:hover,.architecture-page .main-nav>a:not(.nav-cta):hover{background:var(--kid-mint);color:var(--kid-primary)}
+.architecture-page .nav-explore-panel{border-radius:14px;background:#fff;border-top:3px solid var(--kid-accent)}
+.architecture-page .nav-explore-panel a:hover{background:var(--kid-blue);border-radius:8px}
+.architecture-page .main-nav .shop-nav{background:var(--kid-wash);color:var(--kid-dark);border-color:var(--kid-accent);border-radius:12px}
+.page-intro{background:radial-gradient(circle at 12% 30%,var(--kid-lilac),transparent 45%),linear-gradient(115deg,var(--kid-wash),var(--kid-blue));border-bottom:1px solid var(--kid-border)}
+.page-intro h1,.gateway-copy h3,.start-path-card h3,.research-figure h3,.technique-card h5,.raheeq-series-page .series-detail-card h3{color:var(--kid-dark)}
+.page-jump{background:#ffffffc9;border-bottom:1px solid var(--kid-border)}
+.page-jump a{border-color:var(--kid-border);border-radius:100px;padding:7px 13px;background:var(--kid-mint);color:var(--kid-dark);font-weight:600}
+.page-jump a:nth-child(3n+2){background:var(--kid-blue)}.page-jump a:nth-child(3n){background:var(--kid-lilac)}
+.page-jump a:hover,.page-jump a:focus-visible{background:var(--kid-primary);color:#fff}
+.site-gateway,.closing-section{background:linear-gradient(130deg,var(--kid-wash),var(--kid-mint));border-block:1px solid var(--kid-border)}
+.gateway-card,.start-path-card,.research-figure,.technique-card,.practical-card,.document-card,.integration-card,.stage-card,.early-followup-card,.raheeq-series-page .series-detail-card,.general-video-card,.shop-launch{border-radius:18px;box-shadow:var(--kid-shadow);border:1px solid var(--kid-border);background:#fff;overflow:hidden}
+.gateway-card:nth-child(4n+1),.start-path-card:nth-child(4n+1),.raheeq-series-page .series-detail-card:nth-child(4n+1),.practical-card:first-child{border-top:4px solid #e7ab35}
+.gateway-card:nth-child(4n+2),.start-path-card:nth-child(4n+2),.raheeq-series-page .series-detail-card:nth-child(4n+2),.practical-card:nth-child(2){border-top:4px solid #4c9aca}
+.gateway-card:nth-child(4n+3),.raheeq-series-page .series-detail-card:nth-child(4n+3){border-top:4px solid #9b78d0}
+.gateway-card:nth-child(4n),.raheeq-series-page .series-detail-card:nth-child(4n){border-top:4px solid #50ad8b}
+.start-path-card:first-child{background:var(--kid-blue)}.start-path-card:nth-child(2){background:var(--kid-mint)}
+.technique-cluster{background:var(--kid-blue);border-radius:18px;border:1px solid var(--kid-border)}.technique-cluster:nth-child(2){background:var(--kid-mint)}.technique-cluster:nth-child(3){background:var(--kid-lilac)}.technique-cluster:nth-child(4){background:var(--kid-peach)}
+.technique-card{border-inline-start:3px solid var(--kid-accent)}
+.home-research-links .research-figure-grid a{border-radius:16px;background:#fff;border-color:var(--kid-border);border-top:4px solid var(--kid-accent);box-shadow:var(--kid-shadow)}
+.home-research-links .research-figure-grid a:nth-child(2){border-top-color:#4c9aca}.home-research-links .research-figure-grid a:nth-child(3){border-top-color:#9b78d0}
+.home-shop-promo>a{background:var(--kid-wash);border-color:var(--kid-border);border-radius:20px}
+.shop-illustration{background:var(--kid-blue)}
+.button,.nav-cta,.shop-promo-action,.series-detail-link{border-radius:13px!important;font-weight:700;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease;min-height:40px}
+.button-dark,.nav-cta,.shop-promo-action{background:var(--kid-primary);color:#fff;border-color:var(--kid-primary)}
+.button-light{background:var(--kid-accent);color:var(--kid-dark)}
+.hero-slideshow .hero-slide .button-dark{background:var(--kid-accent);color:var(--kid-dark);border-color:var(--kid-accent)}
+.hero-slideshow .hero-slide .button-dark span{color:var(--kid-dark)}
+.hero-slideshow .hero-carousel-images{border-radius:24px;border:2px solid var(--kid-accent);box-shadow:var(--kid-shadow)}
+.hero-slideshow .hero-footer{background:#ffffffd9;border-radius:16px;border:1px solid var(--kid-border)}
+.hero-arrow,.hero-pause,.header-language,.technique-family-filter button{border-radius:100px!important;min-height:36px}
+.hero-pagination button[aria-current="true"]{background:var(--kid-primary)}
+.box-section,.series-section,.site-footer{background:var(--kid-dark)}
+:where(button,a,input,select,textarea,summary):focus-visible{outline:3px solid #a06c14!important;outline-offset:3px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.button:hover,.nav-cta:hover,.shop-promo-action:hover{transform:translateY(-3px);box-shadow:0 6px 14px #173b452b}.gateway-card:hover,.start-path-card:hover,.home-research-links .research-figure-grid a:hover{transform:translateY(-4px);box-shadow:0 12px 24px #173b451a}}
+.kid-theme-control{position:fixed;inset-inline-end:16px;bottom:18px;z-index:90;font:inherit;color:var(--kid-dark);max-width:calc(100vw - 32px)}
+.kid-theme-toggle{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--kid-border);color:var(--kid-dark);box-shadow:0 5px 24px #173b452b;border-radius:100px;padding:9px 15px;font:700 13px var(--sans);cursor:pointer;min-height:44px}
+.kid-theme-toggle svg{width:20px;height:20px;color:var(--kid-primary)}
+.kid-theme-panel{position:absolute;bottom:56px;inset-inline-end:0;min-width:220px;background:#fff;padding:13px;border:1px solid var(--kid-border);border-radius:16px;box-shadow:0 12px 30px #173b4526}
+.kid-theme-panel[hidden]{display:none!important}.kid-theme-panel p{margin:0 0 7px;font-weight:700;font-size:13px}.kid-theme-option{display:flex;align-items:center;gap:10px;width:100%;border:1px solid transparent;border-radius:9px;background:#fff;color:var(--kid-dark);padding:8px;font:600 13px var(--sans);cursor:pointer;text-align:start;min-height:42px}.kid-theme-option:hover,.kid-theme-option[aria-pressed=true]{background:var(--kid-mint);border-color:var(--kid-primary)}.kid-theme-swatch{height:25px;width:35px;border-radius:7px;display:block;flex:none;background:linear-gradient(120deg,#176960 0 33%,#f3be4f 33% 66%,#fff2d3 66%);border:1px solid #0002}.kid-theme-option[data-theme-choice=ocean] .kid-theme-swatch{background:linear-gradient(120deg,#185c87 0 33%,#ffd36d 33% 66%,#dff4ff 66%)}.kid-theme-option[data-theme-choice=garden] .kid-theme-swatch{background:linear-gradient(120deg,#326c48 0 33%,#ffd274 33% 66%,#e5f5da 66%)}
+.kid-click-spark{position:fixed;z-index:1000;pointer-events:none;width:16px;height:16px;border:2px solid var(--kid-accent);border-radius:50%;transform:translate(-50%,-50%);animation:kid-spark .45s ease-out forwards}@keyframes kid-spark{to{opacity:0;transform:translate(-50%,-50%) scale(3.8)}}
+@media(max-width:760px){.kid-theme-control{bottom:12px;inset-inline-end:12px}.kid-theme-toggle{padding:8px 12px}.hero-slideshow .hero-carousel-images{border-radius:16px}.gateway-card,.start-path-card,.technique-card{border-radius:14px}.site-footer{padding-bottom:70px!important}}
+@media(prefers-reduced-motion:reduce){.kid-click-spark{display:none}.kid-theme-toggle,.kid-theme-option,.button,.gateway-card{transition:none!important}}
